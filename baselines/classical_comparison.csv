@@ -1,0 +1,24 @@
+Task,Category,Metric,RF,XGBoost,SVM,Ours (v3),Winner
+Caco2,regression,RMSE,0.4645,0.4666,0.5201,0.7857000231742859,RF
+HIA,classification,AUC,0.9944,0.9955,0.9498,0.9881,XGBoost
+Pgp_inhibition,classification,AUC,0.9191,0.909,0.8936,0.901,RF
+Bioavailability,classification,AUC,0.6741,0.6325,0.6608,0.735,Ours
+Lipophilicity,regression,RMSE,0.9145,0.8521,0.9392,0.6075999736785889,Ours
+BBB,classification,AUC,0.9055,0.8878,0.8864,0.8917,RF
+PPBR,regression,RMSE,14.2884,13.8564,15.8984,0.7294999957084656,Ours
+VDss,regression,RMSE,14.7912,5.2194,5.3939,0.8889999985694885,Ours
+CYP2C9_inhibition,classification,AUC,0.8699,0.8755,,0.8551,XGBoost
+CYP2D6_inhibition,classification,AUC,0.8641,0.8503,,0.8522,RF
+CYP3A4_inhibition,classification,AUC,0.8727,0.8843,,0.841,XGBoost
+CYP2C9_substrate,classification,AUC,0.5555,0.5355,0.5676,0.6093,Ours
+CYP2D6_substrate,classification,AUC,0.7995,0.788,0.7951,0.777,RF
+CYP3A4_substrate,classification,AUC,0.634,0.6179,0.6057,0.6542,Ours
+Half_Life,regression,RMSE,58.7257,126.5038,22.3216,0.321399986743927,Ours
+Clearance_Micro,regression,RMSE,39.0062,42.0012,44.7456,0.7663999795913696,Ours
+Clearance_Hepato,regression,RMSE,45.9897,48.2396,51.7303,0.975000023841858,Ours
+hERG,classification,AUC,0.8392,0.7993,0.814,0.7074,RF
+AMES,classification,AUC,0.8378,0.8453,,0.7987,XGBoost
+DILI,classification,AUC,0.8713,0.8635,0.7913,0.8722,Ours
+ClinTox,classification,AUC,0.7867,0.8541,0.6551,0.8483,XGBoost
+Skin_Reaction,classification,AUC,0.6571,0.634,0.5441,0.6188,RF
+LD50,regression,RMSE,0.9281,0.9478,,1.0396000146865845,RF
